@@ -69,7 +69,21 @@ export default function Landing() {
                       )}
                     </Button>
                   </Link>
+                  <Link to="/signup">
+                    <Button variant="outline">
+                      Sign up to save your resumes
+                    </Button>
+                  </Link>
                 </div>
+                <p className="text-sm text-muted-foreground">
+                  Already have an account?{" "}
+                  <Link
+                    to="/login"
+                    className="font-medium text-foreground underline underline-offset-4 hover:opacity-80"
+                  >
+                    Log in
+                  </Link>
+                </p>
               </div>
               {intro.name ? (
                 <div className="mx-auto aspect-video overflow-hidden rounded-xl lg:order-last lg:aspect-square shadow-xl border-2 border-dashed 2xl:min-w-fit xl:min-w-fit lg:min-w-fit md:max-w-fit hidden md:block lg:block xl:block 2xl:block md:mx-0 border-black">
